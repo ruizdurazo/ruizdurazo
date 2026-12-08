@@ -38,11 +38,11 @@ audio {
 </style>
 
 > quote
-> I think companies run at room temperature because that’s their entropic equilibrium of temperature.
+> [...] I think companies run at room temperature because that’s their entropic equilibrium of temperature. [...]
 >
 > ==But then there’s people who inject heat into businesses.== Brilliant product managers, brilliant people in any job do this. They’re dissatisfied with status quo. They pump energy.
 >
-> ==The best leaders are literally exothermic. They are just like this complete wellspring of heat into the system. Every atom jiggles faster around them. There’s no chance for stasis. Nothing is frozen.==
+> ==The best leaders are literally exothermic. They are just like this complete wellspring of heat into the system. Every atom jiggles faster around them. There’s no chance for stasis. Nothing is frozen.== [...]
 >
 > Founders are not room temperature people. By definition, the main act of starting a company is you’re trying to inject heat into planet Earth. You’re trying to do something like fighting against entropy; you’re trying to make something better or something different.
 >
